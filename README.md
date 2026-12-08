@@ -28,6 +28,7 @@ my portifolio/
 │       │                      # Stack, Contact, Footer, SectionHead, Icon
 ├── assets/
 │   ├── css/styles.css         # Small custom layer: reveal, glow, caret, print
+│   ├── js/loader.js           # No-build module loader (transpiles + resolves imports)
 │   ├── vendor/                # Local React, ReactDOM, Babel and Tailwind scripts
 │   └── images/
 │       ├── profile-transparent.png # Portrait with transparent background
@@ -35,8 +36,10 @@ my portifolio/
 └── 118e6d5b-…-1_all_2232.jpg  # Original source photograph
 ```
 
-Components live in `src/components/` and are imported with ES module syntax. Babel
-compiles the JSX in the browser using `data-type="module"` on the entry script.
+Components live in `src/components/` and are imported with ES module syntax.
+`assets/js/loader.js` fetches each `.jsx` module, transpiles it in the browser with
+Babel (React + CommonJS) and resolves relative imports against the importing file —
+so the multi-file app runs with no bundler and no build step.
 
 ## Running it
 

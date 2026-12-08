@@ -1,0 +1,9 @@
+{
+  "name": "ccdev-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pure React + Tailwind portfolio — no Vite, no build step",
+  "scripts": {
+    "start": "node scripts/start.js"
+  }
+}
